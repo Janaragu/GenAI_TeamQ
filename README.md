@@ -6,7 +6,7 @@ LocalMail AI holt Mails aus Gmail, sortiert sie automatisch in Kategorien, fasst
 
 Gruppenarbeit im Modul Generative KI, FHNW. Abschlusspräsentation am 23.11.2026.
 
-**Team:** _Name_, _Name_, _Name_, _Name_ <!-- TODO Team: Namen eintragen -->
+**Team:** Q
 
 ---
 
