@@ -17,6 +17,10 @@ eval/modellvergleich/results/
 eval/modellvergleich/auswertung.json
 eval/modellvergleich/run.log
 
+# Kursunterlagen und eigene Experimente: nur lokal, nicht im Repository
+kontext/
+notebooks/
+
 # Python
 .venv/
 venv/

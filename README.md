@@ -26,8 +26,6 @@ source .venv/bin/activate        # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 ```
 
-`requirements.txt` enthält auch die Pakete für die Kurs-Notebooks, die Installation dauert deshalb einige Minuten.
-
 **2. Lokales Modell laden** (rund 4 GB)
 
 ```bash
@@ -250,5 +248,8 @@ python -m eval.benchmark --backend ollama --model qwen3.5:4b    # lokales Modell
 | `app/` | FastAPI-Server und Postfach-Oberfläche |
 | `eval/` | Testmails, Metriken- und Benchmark-Skripte, Modellvergleich |
 | `docs/` | Bericht und Roadmap zu lokalen Modellen |
+| `data/` | Lokale Datenbank mit Mails, Protokoll und Agent-Zustand (wird nicht committet) |
 | `schemas.py` | Ausgabeschema des LLM |
+| `requirements.txt` | Benötigte Python-Pakete |
+| `.env.example` | Vorlage für die Konfiguration (`.env`) |
 | `start.sh`, `start.bat` | App mit einem Befehl starten |

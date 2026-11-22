@@ -1,6 +1,6 @@
 # Roadmap: Lokales LLM (Ollama) anbinden
 
-Ziel: LocalMail AI analysiert Mails vollständig lokal mit Ollama, und wir können belegen, wie gut das im Vergleich zum FHNW-Proxy funktioniert. Die Abschlusspräsentation ist am 23.11.2026 (siehe `kontext/gruppenarbeit.txt`).
+Ziel: LocalMail AI analysiert Mails vollständig lokal mit Ollama, und wir können belegen, wie gut das im Vergleich zum FHNW-Proxy funktioniert. Die Abschlusspräsentation ist am 23.11.2026.
 
 ## Ausgangslage (gemessen am 15.11.2026)
 
